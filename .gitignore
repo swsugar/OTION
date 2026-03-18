@@ -1,0 +1,15 @@
+# Eclipse / IDE
+.settings/
+.classpath
+.project
+.metadata/
+bin/
+
+# Maven / Build
+target/
+*.war
+*.jar
+
+# OS / Logs
+*.log
+.DS_Store
